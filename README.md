@@ -327,7 +327,7 @@ Check out some of these stretch feature suggestions if you would like to keep wo
         
 ## Resources
  
-* [Play Tic-Tac-Toe](https://playtictactoe.org/)
+* [Play Tic-Tac-Toe](ht-tps://playtictactoe.org/)
 * [HTML Tables](https://www.w3schools.com/html/html_tables.asp)
 * [getElementsByTagName()](https://www.w3schools.com/jsref/met_document_getelementsbytagname.asp)
 * [Pseudocode](https://www.geeksforgeeks.org/how-to-write-a-pseudo-code/)
